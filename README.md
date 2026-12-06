@@ -2,17 +2,17 @@
 
 # Olá, eu sou o Gerson Santos 👋
 
-**Analista de infraestrutura e desenvolvedor · Coordenadoria de Informática (COINF), São Luís – MA**
+**Analista de Infraestrutura e TI · COINF/SEMED, São Luís – MA**
 
-Automação, redes, servidores e sistemas internos para a rede municipal de ensino.
+Redes, servidores e automação de rotinas de TI para a rede municipal de ensino.
 
 </div>
 
 ## 🔧 O que eu faço
 
 - 🏫 Infraestrutura de TI de ~260 escolas: redes, Wi-Fi, servidores Windows/Linux, virtualização e backups.
-- 🤖 Automação de rotinas com Python, bots e IA (Telegram e Google Chat).
-- 📊 Monitoramento e sistemas web para a equipe técnica.
+- 🤖 Automação de rotinas com scripts, bots e IA (Telegram e Google Chat).
+- 📊 Monitoramento da rede e ferramentas internas para a equipe técnica.
 - 🔐 Active Directory, Google Workspace e gestão de acessos.
 
 ## 🚀 Projetos em destaque
