@@ -25,7 +25,7 @@ Redes, servidores e automação de rotinas de TI para a rede municipal de ensino
 | infra-automation-scripts | Backup de MikroTiks, detecção de conflito de IP, alertas de switches e rotinas de manutenção | Bash, Python, RouterOS, UniFi |
 | workspace-admin-toolkit | Relatórios de armazenamento e preparação segura de reativação de contas (somente leitura) | Python, Reports API |
 
-> Repositórios marcados como privados passam a públicos conforme forem revisados.
+> Os repositórios estão sendo revisados e serão abertos ao público em etapas.
 
 ## 🧰 Tecnologias
 
