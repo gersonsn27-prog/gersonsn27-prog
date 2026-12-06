@@ -21,11 +21,11 @@ Redes, servidores e automação de rotinas de TI para a rede municipal de ensino
 |---|---|---|
 | ti-relatos | Gestão de atendimentos de TI com Kanban, mapa de status de rede de ~260 escolas, app mobile e IA | FastAPI, React, Flutter, PostgreSQL |
 | ad-gestao-usuarios | Painel web e bot de chat para criar usuários no Active Directory e liberar pastas de rede, sem nunca remover nada | Flask, LDAPS, WinRM, Pub/Sub |
-| reset-chat-workspace | Bot de Google Chat para resetar senhas e reativar contas do Workspace, com auditoria | Apps Script, Admin SDK |
-| infra-automation-scripts | Backup de MikroTiks, detecção de conflito de IP, alertas de switches e rotinas de manutenção | Bash, Python, RouterOS, UniFi |
-| workspace-admin-toolkit | Relatórios de armazenamento e preparação segura de reativação de contas (somente leitura) | Python, Reports API |
+| [reset-chat-workspace](https://github.com/gersonsn27-prog/reset-chat-workspace) | Bot de Google Chat para resetar senhas e reativar contas do Workspace, com auditoria | Apps Script, Admin SDK |
+| [infra-automation-scripts](https://github.com/gersonsn27-prog/infra-automation-scripts) | Backup de MikroTiks, detecção de conflito de IP, alertas de switches e rotinas de manutenção | Bash, Python, RouterOS, UniFi |
+| [workspace-admin-toolkit](https://github.com/gersonsn27-prog/workspace-admin-toolkit) | Relatórios de armazenamento e preparação segura de reativação de contas (somente leitura) | Python, Reports API |
 
-> Os repositórios estão sendo revisados e serão abertos ao público em etapas.
+> Os demais repositórios estão em revisão e serão abertos em etapas.
 
 ## 🧰 Tecnologias
 
