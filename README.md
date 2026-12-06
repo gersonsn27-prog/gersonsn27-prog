@@ -19,9 +19,13 @@ Redes, servidores e automação de rotinas de TI para a rede municipal de ensino
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| [ti-relatos](https://github.com/gersonsn27-prog/ti-relatos) | Gestão de atendimentos de TI com Kanban, mapa de status de rede das escolas, app mobile e IA | FastAPI, React, Flutter, PostgreSQL |
+| ti-relatos | Gestão de atendimentos de TI com Kanban, mapa de status de rede de ~260 escolas, app mobile e IA | FastAPI, React, Flutter, PostgreSQL |
+| ad-gestao-usuarios | Painel web e bot de chat para criar usuários no Active Directory e liberar pastas de rede, sem nunca remover nada | Flask, LDAPS, WinRM, Pub/Sub |
+| reset-chat-workspace | Bot de Google Chat para resetar senhas e reativar contas do Workspace, com auditoria | Apps Script, Admin SDK |
+| infra-automation-scripts | Backup de MikroTiks, detecção de conflito de IP, alertas de switches e rotinas de manutenção | Bash, Python, RouterOS, UniFi |
+| workspace-admin-toolkit | Relatórios de armazenamento e preparação segura de reativação de contas (somente leitura) | Python, Reports API |
 
-> Novos projetos entram aqui conforme forem publicados.
+> Repositórios marcados como privados passam a públicos conforme forem revisados.
 
 ## 🧰 Tecnologias
 
@@ -35,6 +39,7 @@ Redes, servidores e automação de rotinas de TI para a rede municipal de ensino
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?logo=proxmox&logoColor=white)
 ![Zabbix](https://img.shields.io/badge/Zabbix-CC2936?logo=zabbix&logoColor=white)
+![MikroTik](https://img.shields.io/badge/MikroTik-293239)
 ![Google Workspace](https://img.shields.io/badge/Google%20Workspace-4285F4?logo=google&logoColor=white)
 
 ## 📈 GitHub
